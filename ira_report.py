@@ -34,14 +34,16 @@ SENDER_PASSWORD = os.environ["SENDER_PASSWORD"]
 
 # Add all recipient email IDs here (separated by commas)
 RECIPIENT_EMAILS = [
-    "anoopsue@sabari.org",
-    # "second@sabari.org",
-    # "third@gmail.com",
+    "vasan@sabari.org",
+    "shaji@sabari.org",
 ]
 
 # Optional CC recipients (leave empty [] if not needed)
-CC_EMAILS = []
-# =================================================
+CC_EMAILS = [
+     "prajeesh@sabari.org", "abhilash@sabari.org", "nka@sabari.org",
+    
+]
+
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
